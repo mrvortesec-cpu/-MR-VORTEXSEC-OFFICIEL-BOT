@@ -1,0 +1,20 @@
+{
+  "users": {
+    "977 317 505": {
+      "sudoList": [
+        "243977 317 505@s.whatsapp.net",
+        "977 317 505@s.whatsapp.net"
+      ],
+      "tagAudioPath": "database/𒋲MR VORTEXSEC OFFICIEL𒋲BOT.mp3",
+      "antilink": true,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "⚡",
+      "welcome": true,
+      "record": true,
+      "type": true,
+      "publicMode": false
+    }
+  }
+}
